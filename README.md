@@ -27,34 +27,7 @@
 
 
 <div align="center">
-
-# 👋 Hey, I'm Sai Thanvish!
-
-### 💻 AI/ML Enthusiast | Full Stack Developer | Builder
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Reality;Exploring+AI+%26+Machine+Learning;Developing+Full+Stack+Applications;Always+Learning+Something+New!" />
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=gksaiise25-source&style=flat-square&color=blue" />
-  <img src="https://img.shields.io/badge/Student-CMRIT-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Focus-AI%2FML-green?style=flat-square" />
-</p>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-🎓 **ISE Student** @ CMR Institute of Technology, Bengaluru
-
-🚀 Passionate about building real-world applications.
-
-🧠 Exploring AI, ML and intelligent systems.
-
-🔧 Interested in software, hardware and IoT.
-
-💡 Turning ideas into working products.
+.
 
 ---
 

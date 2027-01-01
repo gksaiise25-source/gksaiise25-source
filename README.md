@@ -24,10 +24,39 @@
 ---
 
 
+## 👨‍💻 About Me
+
+I'm an Information Science Engineering student at **CMR Institute of Technology, Bengaluru**, passionate about building technology that solves real-world problems.
+
+I enjoy exploring ideas, experimenting with new technologies, and transforming concepts into practical applications.
+
+My interests span across AI/ML, full-stack development, software engineering, databases, and IoT-based hardware systems.
+
+I've worked on projects involving intelligent research analysis, AI-powered healthcare solutions, financial resilience platforms, and embedded systems.
+
+Currently, I'm focused on:
+
+- Building practical AI/ML applications.
+- Developing full-stack web applications.
+- Exploring intelligent automation and data-driven systems.
+- Learning new technologies through hands-on projects.
+- Turning real-world problems into meaningful solutions.
+
+
+## ⚡ A Little About Me
+
+- 🎓 ISE @ CMR Institute of Technology, Bengaluru
+- 💻 Interested in AI/ML and Software Engineering
+- 🚀 Full Stack Development Enthusiast
+- 🧠 Exploring Machine Learning and Generative AI
+- 🔧 Experience with hardware, ESP32, sensors and IoT
+- 🌐 Interested in building scalable applications
+- 📈 Always learning and experimenting with new technologies
+- ♟️ Chess enthusiast
+- 🎯 Focused on building things that actually work
 
 
 
-.
 
 ---
 

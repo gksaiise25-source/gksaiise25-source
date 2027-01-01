@@ -22,6 +22,152 @@
 </div>
 
 ---
+
+
+
+
+<div align="center">
+
+# 👋 Hey, I'm Sai Thanvish!
+
+### 💻 AI/ML Enthusiast | Full Stack Developer | Builder
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Reality;Exploring+AI+%26+Machine+Learning;Developing+Full+Stack+Applications;Always+Learning+Something+New!" />
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=gksaiise25-source&style=flat-square&color=blue" />
+  <img src="https://img.shields.io/badge/Student-CMRIT-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-AI%2FML-green?style=flat-square" />
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+🎓 **ISE Student** @ CMR Institute of Technology, Bengaluru
+
+🚀 Passionate about building real-world applications.
+
+🧠 Exploring AI, ML and intelligent systems.
+
+🔧 Interested in software, hardware and IoT.
+
+💡 Turning ideas into working products.
+
+---
+
+## ⚡ Tech Stack
+
+### 💻 Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" />
+</p>
+
+### 🎨 Frontend & Applications
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,electron" />
+</p>
+
+### ⚙️ Backend
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,fastapi" />
+</p>
+
+### 🗄️ Database
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=supabase,mongodb" />
+</p>
+
+### 🛠️ Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### ☁️ Hosting & Deployment
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vercel,netlify,railway,render,cloudflare" />
+</p>
+
+---
+
+# 🚀 Things I've Built
+
+<div align="center">
+
+### 📚 ResearchIQ
+**AI-Powered Research Paper Analysis**
+
+<img src="https://img.shields.io/badge/AI-Research-blueviolet?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-Analysis-blue?style=for-the-badge" />
+
+</div>
+
+An intelligent platform that analyzes research manuscripts for:
+
+- 📄 Plagiarism risk and novelty
+- ✍️ Grammar and writing quality
+- 🔍 Citation consistency
+- 🧠 Technical and research quality
+
+**Stack:** Python · NLP · ML · Gemini · FastAPI
+
+---
+
+<div align="center">
+
+### 🏥 AI Physiotherapy Assistant
+**Intelligent Exercise & Movement Analysis**
+
+<img src="https://img.shields.io/badge/AI-Healthcare-green?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Computer-Vision-blue?style=for-the-badge" />
+
+</div>
+
+An AI-powered physiotherapy solution focused on:
+
+- 🧍 Body posture analysis
+- 🎯 Exercise movement monitoring
+- 📊 Intelligent feedback
+- 🏃 Physiotherapy assistance
+
+**Stack:** Python · AI/ML · Computer Vision · FastAPI
+
+---
+
+<div align="center">
+
+### 💰 SEVAMITR
+**AI-Powered Financial Resilience Platform**
+
+<img src="https://img.shields.io/badge/AI-FinTech-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ML-Forecasting-purple?style=for-the-badge" />
+
+</div>
+
+Helping gig workers and irregular-income earners prepare for uncertain income.
+
+- 📈 Income prediction
+- ⚠️ Lean-month forecasting
+- 💵 Emergency reserve planning
+- 🔄 Alternative income opportunities
+
+**Stack:** Python · FastAPI · ML · Supabase · React
+
+---
+
+
+
+
+
+
 ### Activity ans Statistics
 
 

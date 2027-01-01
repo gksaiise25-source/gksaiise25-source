@@ -24,6 +24,7 @@
 ---
 
 
+
 ## 👨‍💻 About Me
 
 I'm an Information Science Engineering student at **CMR Institute of Technology, Bengaluru**, passionate about building technology that solves real-world problems.
